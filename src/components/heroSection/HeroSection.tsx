@@ -13,14 +13,15 @@ function HeroSection() {
             Hi, I'm Josue Caballero Sanchez{" "}
             <span className={styles.waving__hand}>👋</span>
           </h1>
-          <h3>Web Developer & IT Professional</h3>
+          <h3>Full-stack Developer & IT Professional</h3>
         </div>
       </div>
       <p>
-        Hi there! I'm a full-stack web developer and IT specialist from Phoenix,
-        Arizona. Through my education and professional experience, I've gained
-        experience in software development, troubleshooting, and system
-        administration.
+        Hi there! I'm a full-stack software developer and IT specialist based in
+        Phoenix, Arizona, with a Bachelor of Science in Computer Science.
+        Through my education and professional experience, I've gained experience
+        in full-stack development, managing IT infrastructure, and providing
+        technical support.
       </p>
       <div className={styles.buttons__container}>
         <a
